@@ -78,6 +78,9 @@ def page(slug, title, desc, body, current=None, extra_head="", scripts="", ld=No
 <p><a href="./naturalization-interview-checklist.html">Interview checklist</a> · <a href="./sources.html">Sources (last checked {CHECKED})</a> · <a href="./unlock.html">Restore a Pro purchase</a> · Contact: <a href="mailto:ari.thread1&#64;gmail.com">ari.thread1&#64;gmail.com</a></p>
 </div></footer>
 {scripts}
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "f214527b45974b1ab347b07a97c5fcac"}}' crossorigin="anonymous"></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
