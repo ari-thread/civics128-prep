@@ -139,7 +139,7 @@ check(sorted(locs) == expected, f"sitemap mismatch: {sorted(locs)} vs {expected}
 
 # 4. No leftover template wording, prices other than $7, or payment leftovers.
 for p in list(ROOT.glob("*.html")) + list(ROOT.glob("*.js")) + list(ROOT.glob("*.txt")):
-    s = p.read_text(errors="ignore")
+    s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", "", p.read_text(errors="ignore"), flags=re.S)
     for bad in ["Part 107", "P107", "608", "609", "FAA", "drone", "{{ORIGIN}}", "stripe.com/fZu"]:
         if p.name.startswith("google"):
             continue
