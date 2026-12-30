@@ -91,8 +91,8 @@ ok(!(await evaluate(hasLic)), "visiting /unlock without a code does not unlock P
 await goto("/unlock.html?session_id=not-a-session");
 ok(!(await evaluate(hasLic)), "invalid session_id does not unlock Pro");
 await goto("/unlock.html?session_id=cs_test_civicsbrowsercheck123");
-ok(await evaluate("(JSON.parse(localStorage.getItem('civics128-prep-v1')||'{}').license||{}).provider") === "stripe", "return link with session_id unlocks Pro");
-ok(await evaluate("location.search") === "", "session_id is removed from the address after unlock");
+await sleep(2500);
+ok(!(await evaluate(hasLic)), "return link with an unverified session_id does not unlock Pro");
 
 await goto("/index.html");
 await evaluate("document.querySelector('[data-mode=interview]').click()");

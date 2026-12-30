@@ -106,7 +106,7 @@
       modeBtn("history", "Progress history", (pro ? "Pro. " : "Pro. ") + state.history.length + " practice tests saved.", !pro) +
       modeBtn("sheet", "Printable review sheet", "Pro. Your missed questions with answers, ready to print.", !pro) +
       "</div>" +
-      '<p class="small">All 128 official questions and answers are free on this site, here and in the <a href="./128-civics-questions-study-guide.html">study guide</a>. USCIS publishes them free: <a href="https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf" rel="noopener">official USCIS list (PDF)</a>. Pro is an optional one-time $' + CFG.price + ' payment for the extra practice tools. <a href="./unlock.html">Already bought Pro? Restore it</a>.</p>' +
+      '<p class="small">All 128 official questions and answers are free on this site, here and in the <a href="./128-civics-questions-study-guide.html">study guide</a>. USCIS publishes them free: <a href="https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf" rel="noopener">official USCIS list (PDF)</a>. Pro is an optional one-time $' + CFG.price + ' payment for the extra practice tools. <a href="./unlock.html#restore">Already bought Pro? Restore it</a>.</p>' +
       "</div>";
   }
   function modeBtn(id, title, desc, pro) {
@@ -313,7 +313,7 @@
       '<div class="locked"><p>All 128 official questions and answers are free, and so are the flashcards and the short practice test. USCIS publishes the official questions free on its website.</p>' +
       "<p>Pro adds the full practice interviews, missed-question review, spaced review, progress history, and a printable review sheet. It is $" + CFG.price + ", paid once.</p>" +
       (url ? '<p><a class="btn primary" href="' + esc(url) + '">Get Pro for $' + CFG.price + "</a></p>" : "<p>Pro is not available to buy yet.</p>") +
-      '<p class="small"><a href="./unlock.html">Already bought Pro? Restore it here.</a></p></div>' +
+      '<p class="small"><a href="./unlock.html#restore">Already bought Pro? Restore it here.</a></p></div>' +
       '<div class="actions"><button class="btn" type="button" data-act="home">Back to practice menu</button></div></div>';
     focusHeading();
   }
@@ -368,4 +368,19 @@
 
   window.addEventListener("storage", e => { if (e.key === STORE) { state = load(); if (!session) home(); } });
   home();
+
+  // Recheck purchased licenses at most once a day when online. Keep offline access
+  // if the network is unavailable; remove access only if the server rejects it.
+  L.watch({
+    cfg: CFG,
+    get: () => state.license,
+    set: lic => {
+      const wasPro = isPro();
+      state.license = lic;
+      save();
+      if (wasPro !== isPro()) {
+        if (!session) home();
+      }
+    }
+  });
 })();

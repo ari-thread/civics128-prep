@@ -1,5 +1,5 @@
 /* Network-first caching keeps deployed content fresh and allows offline study. */
-const CACHE = "civics128-v1";
+const CACHE = "civics128-v2";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./config.js", "./questions.js", "./license.js", "./app.js", "./filing.js",
   "./unlock.html", "./unlock.js", "./favicon.svg", "./manifest.webmanifest",
