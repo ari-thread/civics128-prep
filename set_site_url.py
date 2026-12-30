@@ -11,7 +11,9 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent
 CFG = ROOT / "site.config.json"
 PAGES = ["", "128-civics-questions-study-guide", "2025-civics-practice-test", "2025-vs-2008-civics-test",
-         "65-20-civics-exemption-guide", "current-officials-2026-2027", "naturalization-interview-checklist", "sources"]
+         "65-20-civics-exemption-guide", "current-officials-2026-2027", "naturalization-interview-checklist", "sources",
+         "civics-practice-by-topic", "printable-civics-flashcards", "how-to-study-for-the-2025-civics-test", "civics-test-in-your-language",
+         "failed-civics-test-second-interview", "naturalization-reading-writing-vocabulary", "civics-questions-with-more-than-one-answer"]
 
 def main():
     cfg = json.loads(CFG.read_text())

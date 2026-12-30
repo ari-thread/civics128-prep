@@ -1,10 +1,13 @@
 /* Network-first caching keeps deployed content fresh and allows offline study. */
-const CACHE = "civics128-v2";
+const CACHE = "civics128-v3";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./config.js", "./questions.js", "./license.js", "./app.js", "./filing.js",
   "./unlock.html", "./unlock.js", "./favicon.svg", "./manifest.webmanifest",
   "./128-civics-questions-study-guide.html", "./2025-civics-practice-test.html", "./2025-vs-2008-civics-test.html",
-  "./65-20-civics-exemption-guide.html", "./current-officials-2026-2027.html", "./naturalization-interview-checklist.html", "./sources.html"
+  "./65-20-civics-exemption-guide.html", "./current-officials-2026-2027.html", "./naturalization-interview-checklist.html", "./sources.html",
+  "./civics-practice-by-topic.html", "./printable-civics-flashcards.html", "./how-to-study-for-the-2025-civics-test.html",
+  "./civics-test-in-your-language.html", "./failed-civics-test-second-interview.html", "./naturalization-reading-writing-vocabulary.html",
+  "./civics-questions-with-more-than-one-answer.html", "./topic-practice.js", "./printables.js"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

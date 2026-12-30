@@ -1,0 +1,37 @@
+{
+  "_comment": "Single place for civics answers that depend on who holds an office. Used by tools/build_seo.py to fill the current-officials page. The January 5, 2027 officeholder check updates this file, then runs: python3 tools/build_seo.py && python3 test_civics128.py && python3 build_deploy.py. Do not type these names into any HTML page by hand.",
+  "checked": "December 30, 2026",
+  "checkedISO": "2026-12-30",
+  "uscisUpdatesUrl": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates",
+  "offices": [
+    {
+      "question": 38,
+      "office": "President of the United States",
+      "answers": ["Donald J. Trump", "Donald Trump", "Trump"],
+      "confirmUrl": "https://www.whitehouse.gov/administration/",
+      "confirmName": "White House"
+    },
+    {
+      "question": 39,
+      "office": "Vice President of the United States",
+      "answers": ["JD Vance", "Vance"],
+      "confirmUrl": "https://www.whitehouse.gov/administration/",
+      "confirmName": "White House"
+    },
+    {
+      "question": 30,
+      "office": "Speaker of the House of Representatives",
+      "answers": ["Mike Johnson", "Johnson", "James Michael Johnson (birth name)"],
+      "confirmUrl": "https://www.house.gov/leadership",
+      "confirmName": "house.gov leadership"
+    },
+    {
+      "question": 57,
+      "office": "Chief Justice of the United States",
+      "answers": ["John Roberts", "John G. Roberts, Jr.", "Roberts"],
+      "confirmUrl": "https://www.supremecourt.gov/about/biographies.aspx",
+      "confirmName": "Supreme Court"
+    }
+  ],
+  "nextChange": "A new Congress begins at noon on January 3, 2027. The Speaker of the House is chosen by the new House, so question 30 could change then. Questions 23 (your senators) and 29 (your representative) also depend on the new Congress."
+}

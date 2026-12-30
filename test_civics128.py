@@ -147,6 +147,26 @@ for p in list(ROOT.glob("*.html")) + [q for q in ROOT.glob("*.js") if q.name != 
     for price in re.findall(r"\$\d+", s):
         check(price == "$7", f"{p.name}: unexpected price {price}")
 
+# 4b. Officeholder answers come only from officeholders.json, and every page that shows them matches it.
+office = json.loads((ROOT / "officeholders.json").read_text())
+names = [a for o in office["offices"] for a in o["answers"] if len(a) > 5]
+allowed = {"current-officials-2026-2027.html", "printable-civics-flashcards.html"}
+for p in ROOT.glob("*.html"):
+    s_ = htmlmod.unescape(p.read_text())
+    if p.name not in allowed:
+        for n in names:
+            check(n not in s_, f"{p.name}: officeholder name {n!r} outside the officeholder pages")
+for p in allowed:
+    s_ = htmlmod.unescape((ROOT / p).read_text())
+    for o in office["offices"]:
+        for a in o["answers"]:
+            check(a in s_, f"{p}: missing officeholder answer {a!r} from officeholders.json")
+    check(office["checked"] in s_, f"{p}: missing officeholder checked date")
+for p in ROOT.glob("*.html"):
+    if p.name not in ("unlock.html", "404.html", "google9a39828cd19982e6.html"):
+        check('class="reviewed small"' in p.read_text(), f"{p.name}: no visible reviewed date")
+    check("FAQPage" not in p.read_text(), f"{p.name}: FAQPage structured data is still present")
+
 # 5. Deploy folder is clean.
 dep = ROOT / "deploy"
 if dep.exists():

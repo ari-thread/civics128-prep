@@ -121,3 +121,39 @@ dialog::backdrop { background: rgba(20, 30, 50, .55); }
   .restore-panel { padding: 16px; }
   .restore-panel h2 { font-size: 1.3rem; }
 }
+
+/* Shared additions: footer links, reviewed date, related pages */
+.footer-nav { margin: 10px 0; line-height: 2; }
+.reviewed { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 10px; }
+.related ul { padding-left: 22px; }
+main.wide { max-width: 1040px; }
+.topic-title:focus { outline: none; }
+
+/* Vocabulary lists */
+.vocab-grid { display: grid; gap: 10px 18px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.vocab-group { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 14px; }
+.vocab-group h3 { margin: 4px 0; font-size: 17px; }
+.word-list { margin: 4px 0 8px; padding-left: 20px; }
+
+/* Print options */
+#print-options fieldset { border: 0; padding: 0; margin: 8px 0 12px; }
+#print-options legend { font-weight: 700; color: var(--blue-dark); margin-bottom: 4px; }
+.opt { display: block; font-weight: 400; padding: 4px 0; }
+.opt input { margin-right: 8px; width: 18px; height: 18px; vertical-align: middle; }
+
+/* Printable flashcards */
+.sheet-title { font-size: 20px; }
+.pcards { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.pcard { background: #fff; border: 1px dashed #6b7280; border-radius: 6px; padding: 10px 12px; break-inside: avoid; }
+.pcard-q { font-weight: 600; margin: 0 0 6px; }
+.pcard-a { margin: 0; padding-top: 6px; border-top: 1px solid var(--line); color: var(--good); }
+.pcard-note { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.print-sheet.hide-answers .pcard-a, .print-sheet.hide-answers .pcard-note { visibility: hidden; }
+.study-sheet { border: 2px solid var(--blue); }
+@media print {
+  .pcards { grid-template-columns: 1fr 1fr; gap: 0; }
+  .pcard { border-radius: 0; min-height: 1.6in; }
+  .print-sheet.hide-answers .pcard-a, .print-sheet.hide-answers .pcard-note { visibility: hidden; }
+  .reviewed, .related, .footer-nav { display: none !important; }
+  .study-sheet { break-inside: avoid; }
+}

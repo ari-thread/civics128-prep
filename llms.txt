@@ -15,4 +15,11 @@ All 128 official questions and answers are free on this site. USCIS publishes th
 - [65/20 questions](https://civics128-prep.pages.dev/65-20-civics-exemption-guide): The 20 asterisk questions.
 - [Current officials](https://civics128-prep.pages.dev/current-officials-2026-2027): Questions whose answers can change.
 - [Interview checklist](https://civics128-prep.pages.dev/naturalization-interview-checklist): English and civics parts of the interview.
-- [Sources](https://civics128-prep.pages.dev/sources): Official USCIS sources.
+- [About and sources](https://civics128-prep.pages.dev/sources): Who makes this site, how it is checked, and official USCIS sources.
+- [Questions by topic](https://civics128-prep.pages.dev/civics-practice-by-topic): The 128 questions grouped by topic, with free topic practice.
+- [Printable flashcards](https://civics128-prep.pages.dev/printable-civics-flashcards): Free printable flashcards and a one-page study sheet.
+- [How to study](https://civics128-prep.pages.dev/how-to-study-for-the-2025-civics-test): A simple study plan.
+- [50/20 and 55/15](https://civics128-prep.pages.dev/civics-test-in-your-language): Taking the civics test in your own language.
+- [If you fail the civics test](https://civics128-prep.pages.dev/failed-civics-test-second-interview): The second interview, 60 to 90 days later.
+- [Reading and writing vocabulary](https://civics128-prep.pages.dev/naturalization-reading-writing-vocabulary): Official USCIS vocabulary lists for the English test.
+- [Questions with more than one answer](https://civics128-prep.pages.dev/civics-questions-with-more-than-one-answer): Questions that ask for two, three or five answers.

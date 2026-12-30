@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build the static pages for Civics 128 Field Prep. The study guide is generated from the parsed official list."""
+"""Build the static pages for Civics 128 Field Prep. The study guide is generated from the parsed official list.
+
+Note: do not rerun this script after December 30, 2026. unlock.html was changed later for verified unlock, and
+tools/build_seo.py now maintains the navigation, footer, reviewed dates and structured data on every page.
+"""
 import html
 import json
 from pathlib import Path
