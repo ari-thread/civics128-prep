@@ -1,0 +1,10 @@
+{
+  "name": "Civics 128 Field Prep — 2025 U.S. Citizenship Civics Test",
+  "short_name": "Civics 128",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#1f3a68",
+  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

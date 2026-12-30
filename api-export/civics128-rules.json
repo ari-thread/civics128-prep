@@ -1,0 +1,125 @@
+{
+ "site": "civics128-prep",
+ "license": "U.S. government work, public domain (17 U.S.C. 105). USCIS website policies say information on USCIS.gov is public information and may be distributed or copied.",
+ "disclaimer": "These are quotations of USCIS rules for reference. They are not legal advice and do not decide any person's eligibility.",
+ "filingDateRule": {
+  "cutoff": "2025-10-20",
+  "rules": [
+   {
+    "condition": "Form N-400 filed before October 20, 2025",
+    "test": "2008 Naturalization Civics Test",
+    "quote": "Aliens who filed a naturalization application before October 20, 2025, must take the 2008 Naturalization Civics Test.",
+    "source": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+   },
+   {
+    "condition": "Form N-400 filed on or after October 20, 2025",
+    "test": "2025 Naturalization Civics Test",
+    "quote": "Aliens who file a naturalization application on or after October 20, 2025, must take the 2025 Naturalization Civics Test.",
+    "source": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+   }
+  ]
+ },
+ "tests": {
+  "2025": {
+   "questionBank": 128,
+   "questionsAsked": 20,
+   "correctToPass": 12,
+   "incorrectToFail": 9,
+   "quotes": [
+    "To sufficiently demonstrate knowledge of civics, an alien applying for naturalization must pass a civics test by answering at least 12 of 20 questions correctly.",
+    "The standardized civics test contains 20 questions. The officer stops the test once the alien correctly answers the minimum of 12 questions required to pass the test, or answers nine questions incorrectly.",
+    "An alien passes the civics test if he or she provides a correct answer or provides an alternative phrasing of the correct answer for at least 12 out of the 20 questions.",
+    "An alien fails the civics test if he or she provides an incorrect answer or fails to respond to nine out of the 20 questions."
+   ],
+   "source": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+  },
+  "2008": {
+   "questionBank": 100,
+   "questionsAsked": 10,
+   "correctToPass": 6,
+   "incorrectToFail": 5,
+   "quotes": [
+    "The standardized civics test contains 10 questions. The officer stops the test once the alien correctly answers the minimum number of six questions required to pass the test, or answers five questions incorrectly."
+   ],
+   "source": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+  },
+  "special6520": {
+   "questionBank": 20,
+   "questionsAsked": 10,
+   "correctToPass": 6,
+   "earlyStop": "USCIS does not describe an early stop for the 65/20 test.",
+   "quotes": [
+    "An alien receives special consideration in the civics test if, at the time of filing the application, the alien is 65 years of age or older and has been living in the United States for periods totaling at least 20 years subsequent to a lawful admission for permanent residence.",
+    "The bank of civics test questions for aliens given special consideration contains 20 specially designated civics questions to study. The civics test for aliens given special consideration contains 10 questions.",
+    "An alien who meets the criteria for special consideration passes the civics test if he or she provides a correct answer or provides an alternative phrasing of the correct answer for at least six of 10 civics test questions from the specially designated list of 20 questions."
+   ],
+   "questionNumbers": [
+    2,
+    7,
+    12,
+    20,
+    30,
+    36,
+    38,
+    39,
+    44,
+    52,
+    61,
+    66,
+    74,
+    78,
+    86,
+    94,
+    113,
+    115,
+    121,
+    126
+   ],
+   "source": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+  },
+  "englishExceptions": [
+   {
+    "rule": "50/20",
+    "quote": "The alien is age 50 or older at the time of filing for naturalization and has lived as an LPR in the United States for at least 20 years",
+    "effect": "Exempt from the English requirement but still required to meet the civics requirement; may take the civics test in his or her language of choice with an interpreter."
+   },
+   {
+    "rule": "55/15",
+    "quote": "The alien is age 55 or older at the time of filing for naturalization and has lived as an LPR in the United States for at least 15 years.",
+    "effect": "Exempt from the English requirement but still required to meet the civics requirement; may take the civics test in his or her language of choice with an interpreter."
+   }
+  ],
+  "reexamination": {
+   "quote": "If an alien fails any portion of the English test, the civics test, or all tests during the initial naturalization examination, USCIS reschedules the alien to appear for a second examination between 60 and 90 days after the initial examination."
+  }
+ },
+ "changingAnswers": {
+  "quote": "You must answer the question with the name of the official serving at the time of your naturalization interview.",
+  "source": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
+  "updatesPage": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates",
+  "note": "A new U.S. Congress begins January 3, 2027 (20th Amendment)."
+ },
+ "sources": {
+  "questions": {
+   "title": "USCIS, 128 Civics Questions and Answers (2025 version), M-1778 (09/25)",
+   "url": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
+   "retrieved": "2026-12-30",
+   "sha256": "f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c"
+  },
+  "policy": {
+   "title": "USCIS Policy Manual, Volume 12, Part E, Chapter 2, English and Civics Testing",
+   "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2",
+   "retrieved": "2026-12-30"
+  },
+  "overview": {
+   "title": "USCIS, 2025 Civics Test",
+   "url": "https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test",
+   "retrieved": "2026-12-30"
+  },
+  "updates": {
+   "title": "USCIS, Check for Test Updates",
+   "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates",
+   "retrieved": "2026-12-30"
+  }
+ }
+}

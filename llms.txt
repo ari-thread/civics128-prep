@@ -1,0 +1,18 @@
+# Civics 128 Field Prep
+
+> Civics 128 Field Prep is an independent study site for the 2025 U.S. naturalization civics test (128 official USCIS questions). It is not affiliated with or endorsed by USCIS or the U.S. Department of Homeland Security, and it is not legal advice.
+
+USCIS gives the 2025 civics test to people who file Form N-400 on or after October 20, 2025. The test is spoken. An officer asks up to 20 questions from the list of 128, and 12 correct answers are needed to pass. The officer stops at 12 correct or 9 wrong. People who qualify for 65/20 special consideration study 20 questions marked with an asterisk; 10 are asked and 6 correct are needed.
+
+All 128 official questions and answers are free on this site. USCIS publishes them free.
+
+## Pages
+
+- [Home and practice](https://civics128-prep.pages.dev/): Flashcards, a short practice test, and optional Pro practice tools.
+- [All 128 civics questions and answers](https://civics128-prep.pages.dev/128-civics-questions-study-guide): The official 2025 list with every accepted answer.
+- [2025 civics practice test](https://civics128-prep.pages.dev/2025-civics-practice-test): Scoring and stop rules.
+- [2008 or 2025 civics test?](https://civics128-prep.pages.dev/2025-vs-2008-civics-test): The filing-date rule and a filing-date tool.
+- [65/20 questions](https://civics128-prep.pages.dev/65-20-civics-exemption-guide): The 20 asterisk questions.
+- [Current officials](https://civics128-prep.pages.dev/current-officials-2026-2027): Questions whose answers can change.
+- [Interview checklist](https://civics128-prep.pages.dev/naturalization-interview-checklist): English and civics parts of the interview.
+- [Sources](https://civics128-prep.pages.dev/sources): Official USCIS sources.
