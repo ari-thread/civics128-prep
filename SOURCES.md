@@ -1,6 +1,6 @@
 # Sources
 
-Retrieved December 30, 2026. Copies are in `sources/` (not deployed).
+Retrieved December 30, 2026. The parsed text and official PDFs are in `sources/` (not deployed). Saved web pages are kept locally and are not in this repo.
 
 - USCIS, 128 Civics Questions and Answers (2025 version), M-1778 (09/25): https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf (SHA-256 f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c)
 - USCIS, 2025 Civics Test: https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test
